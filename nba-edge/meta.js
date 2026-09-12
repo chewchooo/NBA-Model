@@ -1,1 +1,1 @@
-window.NBA_EDGE_META={"generated": "2026-09-12T16:36:33", "date": "2026-10-20", "season": "2026-27", "upcoming": true, "counts": {"rows": 74, "games": 3}};
+window.NBA_EDGE_META={"generated": "2026-12-06T09:35:39", "date": "2026-12-06", "season": "2026-27", "upcoming": true, "counts": {"rows": 199, "games": 7}};
